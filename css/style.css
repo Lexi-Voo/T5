@@ -1,0 +1,18 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+  text-align: center;
+}
+
+.responsive-svg-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.responsive-svg {
+  max-width: 90%;
+  height: auto;
+  border: 1px solid #ccc;
+}
